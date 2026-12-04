@@ -81,7 +81,7 @@
         <dependency>
             <groupId>com.github.librepdf</groupId>
             <artifactId>openpdf</artifactId>
-            <version>3.0.6</version>
+            <version>3.0.7</version>
         </dependency>
         <!-- Validation -->
         <dependency>
